@@ -1,0 +1,90 @@
+{
+  "nom": "Ma première vidéo",
+  "projet": {
+    "version": 1,
+    "theme": "cabane",
+    "format": {
+      "largeur": 1080,
+      "hauteur": 1920,
+      "ips": 30
+    },
+    "plans": [
+      {
+        "duree": 3,
+        "camera": "large",
+        "texteHaut": "La cabane hantée",
+        "texteBas": "Pour l'instant… on dirait un jouet."
+      },
+      {
+        "duree": 3.8,
+        "camera": "grosPlanBois",
+        "effet": "bois",
+        "parametres": {},
+        "texteHaut": "Le bois",
+        "texteBas": "Planches et veines : 100 % code."
+      },
+      {
+        "duree": 3.6,
+        "camera": "grosPlanPeinture",
+        "effet": "peinture",
+        "parametres": {},
+        "texteHaut": "La peinture",
+        "texteBas": "Écaillée, elle laisse voir le bois."
+      },
+      {
+        "duree": 3,
+        "camera": "grosPlanSol",
+        "effet": "terrain",
+        "parametres": {},
+        "texteHaut": "Le terrain",
+        "texteBas": "Herbe et boue, brin par brin."
+      },
+      {
+        "duree": 3.6,
+        "camera": "grosPlanOmbres",
+        "effet": "ombres",
+        "parametres": {},
+        "texteHaut": "Les ombres",
+        "texteBas": "Tout se pose enfin sur le sol."
+      },
+      {
+        "duree": 3.6,
+        "camera": "grosPlanCiel",
+        "effet": "ciel",
+        "parametres": {},
+        "texteHaut": "Le ciel",
+        "texteBas": "Chaque étoile est calculée."
+      },
+      {
+        "duree": 4,
+        "camera": "grosPlanLueur",
+        "effet": "lueur",
+        "parametres": {},
+        "texteHaut": "Qui a allumé ?",
+        "texteBas": "Il n'y a personne ici…"
+      },
+      {
+        "duree": 3.4,
+        "camera": "grosPlanBrume",
+        "effet": "brouillard",
+        "parametres": {},
+        "texteHaut": "Le brouillard",
+        "texteBas": "Il rampe au ras du sol."
+      },
+      {
+        "duree": 4,
+        "camera": "final",
+        "texteHaut": "Du jouet au cauchemar",
+        "texteBas": "Tout est fait avec du code. Tu entres ?"
+      }
+    ],
+    "audio": {
+      "voix": null,
+      "musique": null,
+      "volumes": {
+        "voix": 1,
+        "musique": 0.35
+      }
+    }
+  }
+}

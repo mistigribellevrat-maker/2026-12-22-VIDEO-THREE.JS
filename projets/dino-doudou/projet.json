@@ -1,0 +1,76 @@
+{
+  "nom": "Le dino et le doudou",
+  "projet": {
+    "version": 1,
+    "theme": "poursuite",
+    "format": {
+      "largeur": 1080,
+      "hauteur": 1920,
+      "ips": 30
+    },
+    "plans": [
+      {
+        "duree": 3,
+        "camera": "fuite",
+        "texteHaut": "COURS !",
+        "texteBas": "Et surtout, ne te retourne pas."
+      },
+      {
+        "duree": 3.2,
+        "camera": "profil",
+        "texteHaut": "Il fait 8 mètres",
+        "texteBas": "Et il court plus vite que le bus."
+      },
+      {
+        "duree": 2.8,
+        "camera": "gueule",
+        "texteHaut": "Dents : énormes",
+        "texteBas": "Brossage : jamais."
+      },
+      {
+        "duree": 2.8,
+        "camera": "visage",
+        "texteHaut": "Jambes : petites",
+        "texteBas": "Le match est mal parti."
+      },
+      {
+        "duree": 2.9,
+        "camera": "pattes",
+        "texteHaut": "BOUM BOUM BOUM",
+        "texteBas": "Non, ce n’est pas la musique."
+      },
+      {
+        "duree": 3.3,
+        "camera": "tronc",
+        "texteHaut": "Un tronc !",
+        "texteBas": "L’un saute. L’autre écrase."
+      },
+      {
+        "duree": 3,
+        "camera": "stop",
+        "texteHaut": "C’est la fin…",
+        "texteBas": "Adieu, monde cruel."
+      },
+      {
+        "duree": 3.4,
+        "camera": "doudou",
+        "texteHaut": "Euh… pardon ?",
+        "texteBas": "« Tu avais oublié ton doudou. »"
+      },
+      {
+        "duree": 3.6,
+        "camera": "fin",
+        "texteHaut": "Merci, gros bêta !",
+        "texteBas": "Il l’avait dans la main depuis le début."
+      }
+    ],
+    "audio": {
+      "voix": null,
+      "musique": "audio/musique.wav",
+      "volumes": {
+        "voix": 1,
+        "musique": 0.85
+      }
+    }
+  }
+}

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visionneuse</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./voir.css">
+</head>
+<body>
+<div id="alerte" role="alert" hidden></div>
+
+<header id="barre" hidden>
+  <b>Atelier 3D</b>
+  <nav aria-label="Pages"><a href="./voir.html" aria-current="page">Vidéos</a><a href="./bibliotheque.html">Bibliothèque</a></nav>
+  <span></span>
+</header>
+
+<main id="projet" hidden>
+  <section id="fiche">
+    <a href="./voir.html">Vidéos</a>
+    <h1 id="nom"></h1>
+    <p id="resume"></p>
+    <div id="plan"></div>
+    <fieldset>
+      <legend>Afficher</legend>
+      <label><input type="checkbox" id="compare"> La version jouet, sans les effets</label>
+      <label><input type="checkbox" id="telephone"> À la taille d’un téléphone</label>
+      <label title="Repères approximatifs : TikTok, Shorts et Reels changent souvent leur affichage"><input type="checkbox" id="voir-zones"> Ce que TikTok recouvre, à peu près</label>
+      <label class="choix-image">Image <select id="qualite"></select></label>
+    </fieldset>
+  </section>
+
+  <div id="cadre">
+    <canvas id="toile"></canvas>
+    <div id="zones" hidden aria-hidden="true"><i class="haut">Onglets</i><i class="droite">Boutons</i><i class="bas">Pseudo, légende, musique</i></div>
+    <button id="grand-lecture" aria-label="Lire la vidéo" hidden><svg viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/></svg></button>
+    <p id="attente">Préparation du décor…</p>
+  </div>
+
+  <section id="avis">
+    <h2>Remarques</h2>
+    <form id="noter">
+      <label for="texte-remarque" id="repere"></label>
+      <textarea id="texte-remarque" rows="3" maxlength="400" placeholder="Ce qui ne va pas ici"></textarea>
+      <button>Ajouter la remarque</button>
+    </form>
+    <ul id="remarques"></ul>
+    <div id="envoi" hidden><button id="copier">Copier pour Claude</button><button id="effacer" class="discret">Tout effacer</button></div>
+    <div id="sortie" hidden>
+      <label class="choix-image">Rendu <select id="qualite-video"><option value="cinema">cinéma</option><option value="export">simple, plus rapide</option></select></label>
+      <button id="exporter">Exporter la vidéo</button>
+      <progress id="avance" max="1" value="0" hidden></progress>
+      <p id="export-etat" role="status"></p>
+    </div>
+  </section>
+
+  <section id="bande">
+    <div id="jouer">
+      <button id="lecture" aria-label="Lire"><svg viewBox="0 0 24 24"><path/></svg></button>
+      <output id="horloge"></output>
+    </div>
+    <div id="film">
+      <div id="images">
+        <canvas id="planche"></canvas>
+        <div id="marques" aria-hidden="true"></div>
+        <input id="temps" type="range" min="0" step="0.01" value="0" aria-label="Moment de la vidéo">
+      </div>
+      <div id="titres"></div>
+    </div>
+  </section>
+</main>
+
+<main id="choix" hidden></main>
+<script type="module" src="./voir.js"></script>
+</body>
+</html>

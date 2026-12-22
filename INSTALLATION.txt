@@ -1,0 +1,51 @@
+ATELIER 3D : INSTALLATION (une seule fois, avec internet)
+=========================================================
+
+Commence par extraire le ZIP dans un dossier normal, par exemple Documents.
+Ne lance rien depuis l'intérieur du ZIP.
+
+
+MÉTHODE 1 : LA PLUS SIMPLE
+--------------------------
+Double-clique sur installer.bat.
+S'il propose d'installer Node.js ou FFmpeg, tape oui.
+Il demande ensuite de fermer la fenêtre : relance installer.bat,
+jusqu'à lire TOUT EST PRÊT.
+
+
+MÉTHODE 2 : À LA MAIN, SI installer.bat EST BLOQUÉ
+--------------------------------------------------
+Ne désactive pas l'antivirus. Tape les commandes toi-même.
+
+1) Menu Démarrer, tape powershell, Entrée. Puis colle ces lignes une par une :
+
+winget install --id OpenJS.NodeJS.LTS -e
+winget install --id Gyan.FFmpeg -e
+
+   (Si un programme est déjà installé, winget le dit : passe à la suite.)
+
+2) FERME cette fenêtre PowerShell (sinon Windows ne voit pas les nouveaux programmes).
+
+3) Ouvre le dossier de l'atelier (celui qui contient lancer.bat).
+   Clique dans la barre d'adresse, tape powershell, Entrée. Vérifie :
+
+node --version
+ffmpeg -version
+
+   Node doit afficher v22.19 ou plus.
+
+4) Dans la même fenêtre, installe les outils d'export (environ 450 Mo) :
+
+node serveur\installer.mjs
+
+   C'est fini quand tu lis TOUT EST PRÊT.
+
+
+OUVRIR L'ATELIER
+----------------
+Double-clique sur lancer.bat.
+S'il est bloqué, dans la fenêtre PowerShell du dossier :
+
+node serveur.mjs --ouvrir
+
+La suite est dans MODE-EMPLOI.md.

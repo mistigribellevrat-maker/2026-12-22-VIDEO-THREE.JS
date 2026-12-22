@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atelier 3D</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./interface/style.css">
+</head>
+<body>
+<header id="barre">
+  <div class="marque"><span class="cube" aria-hidden="true"></span> Atelier 3D</div>
+  <input id="nom-projet" aria-label="Nom de la vidéo" title="Nom de ta vidéo (clique pour le changer)" maxlength="60" autocomplete="off">
+  <button id="mes-projets">Mes vidéos</button>
+  <span id="sauvegarde" role="status"></span>
+  <span class="ressort"></span>
+  <button id="annuler" class="icone" title="Annuler (Ctrl+Z)" aria-label="Annuler">↶</button>
+  <button id="retablir" class="icone" title="Rétablir (Ctrl+Y)" aria-label="Rétablir">↷</button>
+  <label class="nettete">Aperçu
+    <select id="qualite" title="« Rapide » est plus fluide. La vidéo exportée est toujours en haute qualité.">
+      <option value="leger">rapide</option>
+      <option value="normal">plus net</option>
+    </select>
+  </label>
+    <a id="regarder" class="regarder" href="./voir.html" title="Ouvre la visionneuse : la vidéo telle qu’elle sortira">Regarder</a>
+  <button id="exporter" class="principal">Exporter la vidéo</button>
+</header>
+
+<div id="alerte" role="alert" hidden></div>
+
+<main>
+  <aside id="colonne-plans" aria-label="Décor et plans">
+    <h2 class="ruban">Décor</h2>
+    <div id="themes" role="group" aria-label="Choix du décor"></div>
+    <h2 class="ruban">Plans <span id="duree-totale"></span></h2>
+    <ol id="plans"></ol>
+    <button id="ajouter-plan" class="large">+ Ajouter un plan</button>
+    <a class="discret" href="./apercu.html" title="Mesure la vitesse de cet ordinateur">Test de vitesse</a>
+  </aside>
+
+  <section id="etabli" aria-label="Aperçu de la vidéo">
+    <div id="cadre">
+      <div id="scene">
+        <canvas></canvas>
+        <div id="etiquette-avant" hidden></div>
+        <div id="attente">Préparation du décor…</div>
+      </div>
+    </div>
+    <div id="transport">
+      <button id="lecture" class="rond" aria-label="Lecture" title="Lecture / pause (barre d'espace)">▶</button>
+      <div id="bande">
+        <div id="segments" aria-hidden="true"></div>
+        <div id="tete" aria-hidden="true"></div>
+        <input id="temps" type="range" min="0" max="1" step="0.01" value="0" aria-label="Position dans la vidéo">
+      </div>
+      <output id="horloge"></output>
+      <button id="comparer" aria-pressed="false" title="Montre le décor sans aucun effet">Avant / après</button>
+    </div>
+  </section>
+
+  <aside id="colonne-reglages" aria-label="Réglages">
+    <div id="onglets" role="tablist">
+      <button role="tab" id="onglet-plan" aria-controls="volet-plan" aria-selected="true">Ce plan</button>
+      <button role="tab" id="onglet-son" aria-controls="volet-son" aria-selected="false">Son <span id="pastille-son" hidden>!</span></button>
+    </div>
+    <div id="volet-plan" role="tabpanel" aria-labelledby="onglet-plan"></div>
+    <div id="volet-son" role="tabpanel" aria-labelledby="onglet-son" hidden></div>
+  </aside>
+</main>
+
+<div id="message" role="status" hidden></div>
+<dialog id="fenetre"></dialog>
+<dialog id="confirmation"></dialog>
+
+<noscript>Cette page a besoin de JavaScript.</noscript>
+<script type="module" src="./interface/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "atelier3d-export",
+  "private": true,
+  "description": "Outil d'export MP4 de l'Atelier 3D",
+  "dependencies": {
+    "hyperframes": "0.10.60"
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  }
+}

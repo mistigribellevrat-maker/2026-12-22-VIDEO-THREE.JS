@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>html, body { margin: 0; padding: 0; background: #000; } #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; } canvas { display: block; width: 1080px; height: 1920px; }</style>
+</head>
+<body>
+<!-- Modèle de la page filmée à l'export : le serveur y écrit la durée, la qualité et le projet. -->
+<div id="root" data-composition-id="video" data-no-timeline data-start="0" data-width="1080" data-height="1920" data-fps="30" data-duration="__DUREE__">
+  <canvas id="toile" width="1080" height="1920"></canvas>
+</div>
+<script type="application/json" id="projet">__PROJET__</script>
+<script type="module">
+  import { creerMoteur } from './app/moteur/index.js';
+  import { qualiteVideo } from './app/moteur/qualite.js';
+  const projet = JSON.parse(document.getElementById('projet').textContent);
+  let moteur = null, temps = 0;
+  window.__hf = window.__hf || {};
+  window.__hf.buildReady = window.__hf.buildReady || {};
+  const pret = creerMoteur(document.getElementById('toile'), projet, { qualite: qualiteVideo('__QUALITE__') })
+    .then((m) => { moteur = m; m.dessiner(temps); });
+  window.__hf.buildReady.atelier3d = pret;
+  window.addEventListener('hf-seek', (e) => {
+    temps = e.detail.time;
+    if (moteur) moteur.dessiner(temps);
+    else e.detail.waitUntil(pret);
+  });
+</script>
+</body>
+</html>

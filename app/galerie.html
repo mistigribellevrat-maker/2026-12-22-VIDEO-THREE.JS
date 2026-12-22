@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atelier 3D — matières</title>
+<link rel="icon" href="data:,">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; height: 100vh; display: flex; background: #0e1020; color: #e8eaf6; font: 15px "Segoe UI", sans-serif; }
+  #vue { flex: 0 0 auto; height: 100vh; aspect-ratio: 9 / 16; }
+  canvas { width: 100%; height: 100%; display: block; }
+  #panneau { flex: 1; min-width: 300px; display: flex; gap: 20px; padding: 16px 20px; overflow: hidden; }
+  #choix { flex: 0 0 230px; display: flex; flex-direction: column; gap: 8px; min-height: 0; }
+  #liste { overflow-y: auto; display: flex; flex-direction: column; gap: 4px; }
+  #fiche { flex: 1; overflow-y: auto; min-width: 0; }
+  h1 { font-size: 19px; margin: 0; }
+  h2 { font-size: 22px; margin: 0 0 4px; }
+  button, input[type=search] { font: inherit; padding: 7px 12px; border-radius: 8px; border: 1px solid #3b4270; background: #1d2245; color: inherit; }
+  button { cursor: pointer; text-align: left; }
+  button[aria-pressed="true"] { background: #ffc547; color: #141018; }
+  .motcle { display: inline-block; background: #ffc547; color: #141018; border-radius: 6px; padding: 2px 8px; font-weight: 700; font-size: 13px; }
+  .note { color: #9aa0c8; font-size: 13px; }
+  .reglage { display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; margin: 10px 0; max-width: 420px; }
+  .reglage input { grid-column: 1 / -1; width: 100%; accent-color: #ffc547; }
+  code { display: block; background: #05060c; border: 1px solid #3b4270; border-radius: 8px; padding: 8px; color: #cfe; font: 12px Consolas, monospace; white-space: pre-wrap; }
+  body.image { display: block; background: #000; overflow: hidden; }
+  body.image #panneau { display: none; }
+  body.image #vue { height: 100vh; margin: 0 auto; }
+</style>
+</head>
+<body>
+<div id="vue"></div>
+<div id="panneau">
+  <div id="choix">
+    <h1>Matières</h1>
+    <input type="search" id="recherche" placeholder="château, hiver, spatial…" aria-label="Chercher une matière">
+    <button id="nuit" aria-pressed="false">Lumière de nuit</button>
+    <div id="liste"></div>
+  </div>
+  <div id="fiche"></div>
+</div>
+<script type="module" src="./galerie.js"></script>
+</body>
+</html>

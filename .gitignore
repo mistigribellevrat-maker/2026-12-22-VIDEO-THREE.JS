@@ -1,0 +1,32 @@
+# Outils d'export : réinstallés par installer.bat
+node_modules/
+outils-export/hf-cache/
+outils-export/hf-config/
+outils-export/*.log
+
+# Vidéos et images fabriquées (GitHub refuse les fichiers de plus de 100 Mo)
+videos/
+apercus/
+
+# Projets : on garde projet.json et les scripts ; pas les sons (voix enregistrées), ni les restes d'export
+projets/_corbeille/
+projets/*/audio/
+projets/*/_rendu/
+*.log
+
+# Archive à régénérer
+ATELIER-3D.zip
+
+# Réglages personnels et secrets
+.claude/settings.local.json
+.env
+.env.*
+
+# Python, Windows, éditeurs
+.venv/
+__pycache__/
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
